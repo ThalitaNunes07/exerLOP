@@ -1,0 +1,8 @@
+cadeia nome, sexo, estadocivil
+
+ler (nome)
+ler (sexo)
+ler (estadocivil)
+
+se sexo == "F" e estadocivil == "CASADA":
+    escrever("mulher e casada")

@@ -1,0 +1,13 @@
+#Variáveis
+real numero
+real resultado
+
+ler(numero)
+
+#saida
+se numero mod 2 == 0.0:
+    resultado <- numero + 5
+    escrever("Número é par", + resultado)
+senão:
+    resultado <- numero + 8
+    escrever("Número é ímpar", + resultado)

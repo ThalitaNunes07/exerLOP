@@ -1,0 +1,16 @@
+#Declarar variaveis
+real numero
+real resultado
+
+#Entrada
+ler(numero)
+
+#Verificar se o número é positivo ou negativo
+se numero > 0.0:
+    resultadao <- numero * 2
+    escrever("O número é possitivo. Dobro:", resultado)
+senão se numero < 0.0:
+    resultado <- numero * 3
+    escever("O número é negativo. Triplo:", resultado)
+senão:
+    escrever("O número é zero (neutro).")

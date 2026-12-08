@@ -1,0 +1,11 @@
+#Variáveis
+real a
+
+#Entrada de dados
+ler(a)
+
+#saida
+se a mod 2 == 0.0:
+    escrever("Número é par")
+senão:
+    escrever("Número é impar")
